@@ -1,0 +1,12 @@
+body {
+    background-color: rebeccapurple;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+img {
+    max-width: 200px;
+}

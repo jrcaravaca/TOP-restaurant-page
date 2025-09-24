@@ -1,2 +1,1 @@
-console.log('primera prueba')
-alert('primera prueba')
+import "./styles.css"; 

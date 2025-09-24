@@ -13,7 +13,7 @@
 }
 
 body {
-    max-width: 100%;
+    max-width: 1200px;
     padding-left: 16px;
     padding-right: 16px;
     margin-right: auto;
@@ -63,4 +63,18 @@ header nav button:hover{
 
 .phone img {
   max-width: 16px;
+}
+
+/* HOME */
+
+.title-container {
+  /* background-image: url("../public/img/intro-pic-primary.jpg"); */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+.title-container img {
+  max-width: 500px;
 }

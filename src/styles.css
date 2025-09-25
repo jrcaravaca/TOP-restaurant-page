@@ -68,11 +68,14 @@ header nav button:hover{
 /* HOME */
 
 .title-container {
-  /* background-image: url("../public/img/intro-pic-primary.jpg"); */
+  background-image: url("../public/img/intro-pic-primary.jpg");
   color: white;
   display: grid;
   grid-template-columns: 2fr 1fr;
   margin-top: 150px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
   
 }
 
@@ -116,3 +119,24 @@ header nav button:hover{
   right: 370px;
   margin-top: 10px;
 }
+
+/* MENU */
+  .menu-title {
+    color: white;
+    text-align: center;
+    margin-top: 80px;
+    font-size: 80px;
+    font-family: "Cedarville Cursive", cursive;
+  }
+
+  .menu-container{
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .menu-container div p{
+    font-family: "Cedarville Cursive", cursive;
+    font-size: 30px;
+  }

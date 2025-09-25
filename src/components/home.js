@@ -15,8 +15,8 @@ export function home(container) {
     homeText.textContent = 'Savor moments of bliss with every sip, as our expertly crafted coffees and delectable pastries embrace your senses.'
 
     titleContainer.appendChild(subtitle)
-    titleContainer.appendChild(title)
     titleContainer.appendChild(homeImg)
+    titleContainer.appendChild(title)
     titleContainer.appendChild(homeText)
 
     container.appendChild(titleContainer)

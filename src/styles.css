@@ -1,6 +1,6 @@
 /* FONT IMPORT */
 @import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Cedarville+Cursive&display=swap');
 
 /* RESET AN BASE STYLES */
 
@@ -70,11 +70,49 @@ header nav button:hover{
 .title-container {
   /* background-image: url("../public/img/intro-pic-primary.jpg"); */
   color: white;
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  margin-top: 150px;
   
 }
 
 .title-container img {
-  max-width: 500px;
+  max-width: 350px;
+  margin-bottom: 50px;
+
+}
+
+.title-container h3 {
+  font-size: 30px;
+  font-family: "Cedarville Cursive", cursive;
+}
+
+.title-container h3:before {
+  content: "";
+  display: block;
+  height: 1px;
+  width: 200px;
+  background-color: #5f6362;
+}
+
+.title-container h1 {
+  font-size: 150px;
+  font-family: "Merrywheather";
+  margin-top: -200px;
+}
+
+.title-container p {
+  font-size: 28px;
+  font-family: "Arial"; 
+}
+
+.title-container p:after {
+  content: "";
+  display: block;
+  height: 1px;
+  width: 200px;
+  background-color: #5f6362;
+  position: absolute;
+  right: 370px;
+  margin-top: 10px;
 }

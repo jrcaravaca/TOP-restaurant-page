@@ -1,7 +1,12 @@
 /* FONT IMPORT */
-@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Cedarville+Cursive&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Story+Script&display=swap');
 
+/* VARIABLES */
+:root {
+  --title-font: "Cedarville Cursive", cursive;
+  --main-font: "Story Script", sans-serif;
+  --name-font: "Merriweather"
+}
 /* RESET AN BASE STYLES */
 
 *{
@@ -9,7 +14,7 @@
     margin: 0;
     box-sizing: border-box;
     font-size: 18px;
-    font-family: sans-serif;
+    font-family: var(--main-font)
 }
 
 body {
@@ -45,6 +50,7 @@ header nav button {
   padding: 8px;
   border: none;
   cursor: pointer;
+  font-size: 24px;
 }
 
 header nav button:hover{
@@ -68,7 +74,7 @@ header nav button:hover{
 /* HOME */
 
 .title-container {
-  background-image: url("../public/img/intro-pic-primary.jpg");
+  /* background-image: url("../public/img/intro-pic-primary.jpg"); */
   color: white;
   display: grid;
   grid-template-columns: 2fr 1fr;
@@ -87,7 +93,7 @@ header nav button:hover{
 
 .title-container h3 {
   font-size: 30px;
-  font-family: "Cedarville Cursive", cursive;
+  font-family: var(--title-font)
 }
 
 .title-container h3:before {
@@ -99,14 +105,14 @@ header nav button:hover{
 }
 
 .title-container h1 {
-  font-size: 150px;
-  font-family: "Merrywheather";
+  font-size: 120px;
+  font-family: var(--title-font);
   margin-top: -200px;
 }
 
 .title-container p {
   font-size: 28px;
-  font-family: "Arial"; 
+  font-family: var(--main-font); 
 }
 
 .title-container p:after {
@@ -140,3 +146,27 @@ header nav button:hover{
     font-family: "Cedarville Cursive", cursive;
     font-size: 30px;
   }
+
+  /* ABOUT */
+  .about-container {
+    display: flex;
+    margin-top: 150px;
+    justify-content: space-between;
+  }
+
+  .about-container img {
+    max-width: 400px;
+  }
+
+.about-container h2 {
+  font-family: var(--title-font);
+  font-size: 70px;
+  color: white;
+}
+
+.about-container p {
+  color: white;
+  font-size: 24px;
+  max-width: 500px;
+  margin-bottom: 20px;
+}

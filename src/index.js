@@ -1,10 +1,11 @@
 import "./styles.css"; 
 import { home } from "./components/home";
 import { menu } from "./components/menu";
+import { about } from "./components/about";
 
 const container = document.getElementById('content')
 
-about(container); 
+home(container); 
 
 const buttons = document.querySelectorAll('button')
 const buttonHome = buttons[0]; 
@@ -17,3 +18,6 @@ buttonMenu.addEventListener('click', () => {
 })
 
 const buttonAbout = buttons[2]; 
+buttonAbout.addEventListener('click', () => {
+    about(container)
+})

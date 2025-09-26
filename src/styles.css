@@ -24,6 +24,14 @@ body {
     margin-right: auto;
     margin-left: auto;
     background-color: #090a0a;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+}
+
+main {
+  margin-top: -150;
 }
 
 /* HEADER  */
@@ -71,6 +79,7 @@ header nav button:hover{
   max-width: 16px;
 }
 
+
 /* HOME */
 
 .title-container {
@@ -78,7 +87,6 @@ header nav button:hover{
   color: white;
   display: grid;
   grid-template-columns: 2fr 1fr;
-  margin-top: 150px;
   background-repeat: no-repeat;
   background-position: center;
   background-size: contain;
@@ -130,7 +138,6 @@ header nav button:hover{
   .menu-title {
     color: white;
     text-align: center;
-    margin-top: 80px;
     font-size: 80px;
     font-family: "Cedarville Cursive", cursive;
   }
@@ -150,7 +157,6 @@ header nav button:hover{
   /* ABOUT */
   .about-container {
     display: flex;
-    margin-top: 150px;
     justify-content: space-between;
   }
 
@@ -169,4 +175,9 @@ header nav button:hover{
   font-size: 24px;
   max-width: 500px;
   margin-bottom: 20px;
+}
+/* FOOTER */ 
+footer {
+  color: white;
+  text-align: center;
 }
